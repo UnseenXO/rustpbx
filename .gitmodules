@@ -1,0 +1,6 @@
+[submodule "third_party/flexisip"]
+	path = third_party/flexisip
+	url = https://github.com/BelledonneCommunications/flexisip.git
+[submodule "third_party/flexisip-conference"]
+	path = third_party/flexisip-conference
+	url = https://github.com/BelledonneCommunications/flexisip-conference.git
